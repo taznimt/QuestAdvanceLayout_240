@@ -86,6 +86,8 @@ fun ActivitasPertama(modifier: Modifier){
                     Text(
                         text = stringResource(id = R.string.nama1),
                         fontSize = 30.sp,
+                        color = Color.White,
+
                     )
                 }
             }
