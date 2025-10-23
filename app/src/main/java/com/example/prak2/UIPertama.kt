@@ -1,9 +1,18 @@
-package com.example.myuipertama
+package com.example.UIPertama
 
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import java.lang.reflect.Modifier
 
 @Composable
 fun ActivitasPertama(modifier: Modifier){
+    Column(modifier = Modifier.padding(top= 100.dp)
+        .fillMaxSize(),
+
+    }
 
 }
