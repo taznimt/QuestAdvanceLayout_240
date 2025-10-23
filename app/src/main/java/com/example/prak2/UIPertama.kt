@@ -87,6 +87,7 @@ fun ActivitasPertama(modifier: Modifier){
                         text = stringResource(id = R.string.nama1),
                         fontSize = 30.sp,
                         color = Color.White,
+                        modifier = Modifier.padding(top = 15.dp)
 
                     )
                 }
