@@ -75,6 +75,7 @@ fun ActivitasPertama(modifier: Modifier){
                 containerColor = Color.Blue
             )) {
             Row() {
+                val gambar = painterResource(id = R.drawable.umy)
 
             }
 
