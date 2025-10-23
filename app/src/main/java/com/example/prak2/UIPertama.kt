@@ -85,6 +85,7 @@ fun ActivitasPertama(modifier: Modifier){
                 Column() {
                     Text(
                         text = stringResource(id = R.string.nama1),
+                        fontSize = 30.sp,
                     )
                 }
             }
