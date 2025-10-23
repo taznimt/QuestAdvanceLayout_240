@@ -76,6 +76,9 @@ fun ActivitasPertama(modifier: Modifier){
             )) {
             Row() {
                 val gambar = painterResource(id = R.drawable.umy)
+                Image(
+                    painter = gambar,
+                )
 
             }
 
