@@ -25,23 +25,30 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun ActivitasPertama(modifier: Modifier){
-    Column(modifier = Modifier.padding(top=100.dp)
-        .fillMaxSize(),
+fun ActivitasPertama(modifier: Modifier) {
+    Column(
+        modifier = Modifier.padding(top = 100.dp)
+            .fillMaxSize(),
         horizontalAlignment = Alignment.CenterHorizontally
-    ){
-        Text(text = stringResource(id = R.string.prodi),
+    ) {
+        Text(
+            text = stringResource(id = R.string.prodi),
             fontSize = 35.sp,
-            fontWeight = FontWeight.Bold)
-        Text(text = stringResource(id = R.string.univ),
-            fontSize = 22.sp)
+            fontWeight = FontWeight.Bold
+        )
+        Text(
+            text = stringResource(id = R.string.univ),
+            fontSize = 22.sp
+        )
         Spacer(modifier = Modifier.height(height = 25.dp))
-        Card(modifier = Modifier
-            .fillMaxWidth(fraction = 1f)
-            .padding(all=12.dp),
+        Card(
+            modifier = Modifier
+                .fillMaxWidth(fraction = 1f)
+                .padding(all = 12.dp),
             colors = CardDefaults.cardColors(
                 containerColor = Color.Black
-            )) {
+            )
+        ) {
             Row() {
                 val gambar = painterResource(id = R.drawable.umy)
                 Image(
@@ -68,12 +75,14 @@ fun ActivitasPertama(modifier: Modifier){
             }
         }
         Spacer(modifier = Modifier.height(height = 25.dp))
-        Card(modifier = Modifier
-            .fillMaxWidth(fraction = 1f)
-            .padding(all=12.dp),
+        Card(
+            modifier = Modifier
+                .fillMaxWidth(fraction = 1f)
+                .padding(all = 12.dp),
             colors = CardDefaults.cardColors(
                 containerColor = Color.Blue
-            )) {
+            )
+        ) {
             Row() {
                 val gambar = painterResource(id = R.drawable.umy)
                 Image(
@@ -93,7 +102,7 @@ fun ActivitasPertama(modifier: Modifier){
                     Text(
                         text = stringResource(id = R.string.alamat1),
                         fontSize = 30.sp,
-                        color = Color(color= 0xFF64B5F6),
+                        color = Color(color = 0xFF64B5F6),
                         modifier = Modifier.padding(top = 15.dp)
 
                     )
@@ -110,12 +119,14 @@ fun ActivitasPertama(modifier: Modifier){
 
         }
         Spacer(modifier = Modifier.height(height = 25.dp))
-        Card(modifier = Modifier
-            .fillMaxWidth(fraction = 1f)
-            .padding(all=12.dp),
+        Card(
+            modifier = Modifier
+                .fillMaxWidth(fraction = 1f)
+                .padding(all = 12.dp),
             colors = CardDefaults.cardColors(
                 containerColor = Color.Green
-            )) {
+            )
+        ) {
             Row() {
                 val gambar = painterResource(id = R.drawable.umy)
                 Image(
@@ -132,22 +143,30 @@ fun ActivitasPertama(modifier: Modifier){
                         modifier = Modifier.padding(top = 15.dp)
 
                     )
+                    Text(
+                        text = stringResource(id = R.string.alamat2),
+                        fontSize = 30.sp,
+                        color = Color(0xFFBAFCF0) ,
+                        modifier = Modifier.padding(top = 15.dp)
+
+                    )
+
+                }
 
             }
 
-        }
-
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-        ) {
-            Text(
-                text = stringResource(id = R.string.copy),
+            Box(
                 modifier = Modifier
-                    .align(Alignment.BottomCenter)
-                    .padding(bottom = 50.dp)
-            )
-        }
+                    .fillMaxSize()
+            ) {
+                Text(
+                    text = stringResource(id = R.string.copy),
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .padding(bottom = 50.dp)
+                )
+            }
 
+        }
     }
 }
