@@ -45,6 +45,15 @@ fun ActivitasPertama(modifier: Modifier) {
                 contentDescription = null,
                 modifier = Modifier.size(size = 100.dp).padding(all = 5.dp)
             )
+            Spacer(modifier = Modifier.width(width = 30.dp))
+            Column() {
+                Text(
+                    text = stringResource(id = R.string.nama),
+                    fontSize = 30.sp,
+                    fontFamily = FontFamily.Cursive,
+                    color = Color.White,
+                    modifier = Modifier.padding(top = 15.dp)
+                )
     }
 
 }
